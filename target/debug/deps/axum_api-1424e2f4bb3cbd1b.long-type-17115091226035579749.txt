@@ -1,0 +1,2 @@
+fn(Json<Vehicle>) -> impl std::future::Future<Output = ()> {post_vehicle}
+fn(Json<Vehicle>) -> impl std::future::Future<Output = ()> {post_vehicle}: Handler<_, _>

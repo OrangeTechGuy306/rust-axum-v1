@@ -1,0 +1,1 @@
+fn(axum::Json<Vehicle>) -> impl std::future::Future<Output = ()> {post_vehicle}: Handler<_, _>

@@ -1,0 +1,4 @@
+Invoke-RestMethod -Url http://localhost:3000/
+
+
+Invoke-RestMethod -Url http://localhost:3000/vehicle

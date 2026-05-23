@@ -1,0 +1,1 @@
+impl std::future::Future<Output = Json<Vehicle>>: Handler<_, _>
